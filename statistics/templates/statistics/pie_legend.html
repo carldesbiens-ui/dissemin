@@ -38,6 +38,11 @@
     </small>
     {% if combined_status_form %}
         </fieldset>
+        <div class="statspie_clear">
+            <a href="{% url 'search' %}" class="statspie_clear_link">
+                {% trans 'Clear filters' %}
+            </a>
+        </div>
     {% else %}
         </div>
     {% endif %}

@@ -141,3 +141,20 @@ input[type=checkbox]:checked ~ .statsCaptionCheckmark
 #screenPartners {
     background-color: #71AF33;
 }
+
+
+/* Clear filters link for pie chart */
+.statspie_clear {
+    text-align: center;
+    margin-top: 0.5rem;
+    padding-top: 0.5rem;
+    border-top: 1px solid #e0e0e0;
+}
+.statspie_clear_link {
+    font-size: 0.875rem;
+    color: #419BE8;
+    text-decoration: none;
+}
+.statspie_clear_link:hover {
+    text-decoration: underline;
+}
